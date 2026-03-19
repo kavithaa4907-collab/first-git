@@ -8,3 +8,4 @@ elif mark >= 70:
     print("Grade :C")
 else:
     print("Grade : D")
+print("Average:",mark/100)
