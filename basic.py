@@ -1,2 +1,10 @@
-print("Additiom:",2+2)
-print("Subtraction:",4-6)
+mark = 76
+
+if mark >= 90:
+    print("Grade :A")
+elif mark >= 80:
+    print("Grade :B")
+elif mark >= 70:
+    print("Grade :C")
+else:
+    print("Grade : D")
